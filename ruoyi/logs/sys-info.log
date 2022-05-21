@@ -1,0 +1,35 @@
+10:29:39.234 [main] INFO  Test - [logStarting,50] - Starting Test on C with PID 19028 (started by anke1 in D:\ZBMintor\ruoyi)
+10:29:39.330 [main] INFO  Test - [logStartupProfileInfo,679] - The following profiles are active: test
+10:29:46.640 [main] INFO  c.a.d.p.DruidDataSource - [init,991] - {dataSource-1} inited
+10:29:47.255 [main] INFO  i.l.c.EpollProvider - [<clinit>,68] - Starting without optional epoll library
+10:29:47.259 [main] INFO  i.l.c.KqueueProvider - [<clinit>,70] - Starting without optional kqueue library
+10:29:48.402 [main] INFO  o.q.i.StdSchedulerFactory - [instantiate,1208] - Using default implementation for ThreadExecutor
+10:29:48.425 [main] INFO  o.q.c.SchedulerSignalerImpl - [<init>,61] - Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+10:29:48.426 [main] INFO  o.q.c.QuartzScheduler - [<init>,229] - Quartz Scheduler v.2.3.0 created.
+10:29:48.436 [main] INFO  o.q.c.QuartzScheduler - [initialize,294] - Scheduler meta-data: Quartz Scheduler (v2.3.0) 'RuoyiScheduler' with instanceId 'C1634437788406'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 20 threads.
+  Using job-store 'org.springframework.scheduling.quartz.LocalDataSourceJobStore' - which supports persistence. and is clustered.
+
+10:29:48.436 [main] INFO  o.q.i.StdSchedulerFactory - [instantiate,1362] - Quartz scheduler 'RuoyiScheduler' initialized from an externally provided properties instance.
+10:29:48.436 [main] INFO  o.q.i.StdSchedulerFactory - [instantiate,1366] - Quartz scheduler version: 2.3.0
+10:29:48.439 [main] INFO  o.q.c.QuartzScheduler - [setJobFactory,2287] - JobFactory set to: org.springframework.scheduling.quartz.AdaptableJobFactory@24b3f778
+10:29:51.048 [main] INFO  o.m.driver.cluster - [info,71] - Cluster created with settings {hosts=[39.107.85.115:27717], mode=SINGLE, requiredClusterType=UNKNOWN, serverSelectionTimeout='30000 ms', maxWaitQueueSize=500}
+10:29:51.158 [cluster-ClusterId{value='616b8a9f7ea48d4a54d3fb4b', description='null'}-39.107.85.115:27717] INFO  o.m.d.connection - [info,71] - Opened connection [connectionId{localValue:1, serverValue:3181}] to 39.107.85.115:27717
+10:29:51.168 [cluster-ClusterId{value='616b8a9f7ea48d4a54d3fb4b', description='null'}-39.107.85.115:27717] INFO  o.m.driver.cluster - [info,71] - Monitor thread successfully connected to server with description ServerDescription{address=39.107.85.115:27717, type=STANDALONE, state=CONNECTED, ok=true, version=ServerVersion{versionList=[3, 4, 23]}, minWireVersion=0, maxWireVersion=5, maxDocumentSize=16777216, logicalSessionTimeoutMinutes=null, roundTripTimeNanos=8768100}
+10:29:53.151 [main] INFO  s.d.s.w.PropertySourcedRequestMappingHandlerMapping - [initHandlerMethods,69] - Mapped URL path [/v2/api-docs] onto method [public org.springframework.http.ResponseEntity<springfox.documentation.spring.web.json.Json> springfox.documentation.swagger2.web.Swagger2Controller.getDocumentation(java.lang.String,javax.servlet.http.HttpServletRequest)]
+10:29:55.732 [main] INFO  s.d.s.w.p.DocumentationPluginsBootstrapper - [start,160] - Context refreshed
+10:29:55.783 [main] INFO  s.d.s.w.p.DocumentationPluginsBootstrapper - [start,163] - Found 1 custom documentation plugin(s)
+10:29:55.783 [main] INFO  s.d.s.w.p.DocumentationPluginsBootstrapper - [start,169] - Skipping initializing disabled plugin bean swagger v2.0
+10:29:55.822 [main] INFO  Test - [logStarted,59] - Started Test in 17.407 seconds (JVM running for 19.191)
+10:29:56.817 [Thread-4] INFO  o.q.c.QuartzScheduler - [shutdown,666] - Scheduler RuoyiScheduler_$_C1634437788406 shutting down.
+10:29:56.819 [Thread-4] INFO  o.q.c.QuartzScheduler - [standby,585] - Scheduler RuoyiScheduler_$_C1634437788406 paused.
+10:29:56.821 [Thread-4] INFO  o.q.c.QuartzScheduler - [shutdown,740] - Scheduler RuoyiScheduler_$_C1634437788406 shutdown complete.
+10:29:56.822 [Thread-4] INFO  sys-user - [shutdownAsyncManager,31] - ====关闭后台任务任务线程池====
+10:29:56.841 [Thread-4] INFO  c.a.d.p.DruidDataSource - [close,1928] - {dataSource-1} closed
+10:29:56.856 [Quartz Scheduler [RuoyiScheduler]] INFO  o.q.c.QuartzScheduler - [start,547] - Scheduler RuoyiScheduler_$_C1634437788406 started.
+10:31:07.114 [main] INFO  Test - [logStarting,50] - Starting Test on C with PID 7588 (started by anke1 in D:\ZBMintor\ruoyi)
+10:31:07.140 [main] INFO  Test - [logStartupProfileInfo,679] - The following profiles are active: test

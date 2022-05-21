@@ -1,0 +1,73 @@
+/* 样式重置 */
+body,h1,h2,h3,h4,h5,h6,div,p,dl,dt,dd,ol,ul,li,form,table,th,td,a,img,span,strong,var,em,input,textarea,select,option{margin: 0; padding: 0;}
+html,body{font-family:"微软雅黑",Arail,Tabhoma; font-size: 1rem; text-align: left;}
+ul,ol{list-style: none;}
+img{border: 0;}
+input,select,textarea{outline:0;}
+textarea{resize:none;}
+table{border-collapse: collapse; border-spacing: 0;}
+th,strong,var,em{font-weight: normal; font-style: normal;}
+a{text-decoration: none;}
+/* 公共部分 */
+.f-l{float:left}
+.f-r{float:right}
+.c-fix{clear:both}
+.center{text-align:center}
+a{text-decoration: none;}
+.clear{clear: both;}
+/* 头部 */
+body{background-color:#efefef;margin: 0 auto;}
+.home_main_part{display:block;width:65rem;height:auto;margin-left:auto;margin-right:auto; width: 65rem;background-color:white;}
+.home_top_bar_left{ display: block;width: 31rem;}
+.home_top_bar{display:block;height:5rem;width:65rem;background-color:#fff;}
+.home_top_bar_logo{display:block;margin-left: 4rem;margin-top: 1rem;}
+.home_top_bar_separate{background-color:#d3d3d3;display:block;height:1.2rem;width: 0.06rem;margin-top:-0.1rem;margin-left:1rem;}
+.home_top_bar_separate2{background-color:#d3d3d3;display:block;height:2.2rem;margin-left: 1.7rem;margin-top: 1.2rem; width: 0.06rem;}
+.home_top_bar_link{display:block;text-decoration:none;color:red;margin-top:-0.15rem;margin-left:0.6rem}
+.home_top_bar_link:hover{color:#feac00; }
+.home_top_bar_msg{ color: #a9a9a9;
+    font-size: 1rem;
+    margin-left: 1.7rem;
+    margin-top: 1.7rem;}
+.home_top_bar_right a{display: block;margin: 1.7rem 3rem 0 0;color: red;}
+.home_top_bar_right a:hover{color: #feac00;}
+
+/* 内容 */
+.companyNews_details,.enterpriseNews_details{width:51rem;background-color:#fff; padding:0rem 7rem 7rem 7rem;margin: 0 auto;border-top: 0.1rem solid #feac00;border-bottom: 0.1rem solid #feac00;}
+.companyNews_details h2,.enterpriseNews_details h2{text-align: center;padding:4rem 0 2rem;font-size: 1.5rem; line-height: 2.5rem;margin-right: 1rem;color: #000;}
+.companyNews_details div,.enterpriseNews_details div{font-size: 1rem; line-height: 1.5rem;float:right;}
+.companyNews_details p,.enterpriseNews_details p{text-align: center;}
+.companyNews_details img,.enterpriseNews_details img{width: 27rem;display: inline-block;margin: 2rem 0 0 1rem;}
+.companyNews_details h3,.enterpriseNews_details h3{text-align: center;font-weight: 500;width: 30rem;font-size: 0.9rem;margin:1rem auto 0;}
+
+.news_text{border: medium none;
+    display: block;
+    font-family: "微软雅黑";
+    font-size: 1.2rem;
+    height: 51rem;
+    width: 51rem;line-height: 3rem;margin-top: 4rem;}
+/* 尾部 */
+.home_down_bar{display:block;background-color:#fff;height:15rem;width:65rem;font-size: 0.9rem;}
+.home_down_bar_content{padding: 1rem 0 1rem 4.5rem;line-height: 2rem;}
+.home_down_bar_content a{color: #000;}
+.home_down_bar_qr{display:block;margin-right: 2.5rem;margin-top: 1rem;width:21rem}
+.home_down_bar_pzx{display: block;
+    height: auto;
+    width: 8rem;}
+.home_down_bar_jwd{display: block;
+    height: auto;
+    margin-right: 2rem;
+    width: 8rem;}
+.home_down_bar_pzx_content{color: #000;
+    display: block;
+    line-height: 0.2rem;
+    margin: 1rem 0 0 0.5rem;
+    text-align: center;}
+.home_down_bar_jwd_content{ color: #000;
+    display: block;
+    line-height: 0.2rem;
+    margin-right: 2rem;
+    margin: 1rem 2.32rem 0 0;
+    text-align: center;}
+.home_down_bar_pzx_content p,.home_down_bar_jwd_content p{line-height: 3rem;}
+.home_down_bar_footer{color: #A3A3A3;border-top: 1px solid #ccc;padding: 0.8rem 0;text-align: center;}
