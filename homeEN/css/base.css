@@ -156,9 +156,10 @@ body {
 .home_top_bar_msg {
     color: #feac00;
     font-size: 1rem;
+    font-weight: bold;
     width: 18rem;
     margin-left: 17.5rem;
-    margin-top: -2.7rem;
+    margin-top: -1.9rem;
     line-height: 1.5rem;
 }
 
